@@ -1,3 +1,3 @@
 * [Home](Home)
 * [Help](Help)
-  * [Configure wired network](Configure_wired_network)
+  * [Connect to wired network](Connect-to-wired-network)
