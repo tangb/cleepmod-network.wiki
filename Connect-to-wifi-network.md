@@ -10,6 +10,7 @@ To connect to wifi network of your choice click on `connect` button at end of ne
 ![](https://github.com/tangb/cleepmod-network/blob/master/resources/wifi_connect_dialog.png)
 
 ## Connection messages
+After clicking on connect button dialog closes and new message should appear near network you choose to connect to:
 * **Not connected**: when wifi interface is not connected to a network
 * **Connecting...**: when wifi interface is connecting to a network
 * **Connected with ip address xxx.xxx.xxx.xxx**: when wifi interface is connected to a network. It also displays the ip address
